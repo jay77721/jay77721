@@ -2,7 +2,12 @@
 
 <div align="center">
 
-# ⚡ Jay / @jay77721
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.png" />
+    <img width="324" src="./assets/title-light.png" alt="⚡ Jay / @jay77721" />
+  </picture>
+</h1>
 
 ### `RAG Engine & Ingestion` · `AI Agent Workflows` · `Distributed Systems`
 
@@ -22,28 +27,32 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 **RAG Engine [@infiniflow](https://github.com/infiniflow)**: Go ingestion pipeline, parser / chunker / tokenizer, PaddleOCR / PDFium / VLM, table & layout fidelity.
-- 🤖 **Agent Workflows**: [`CXWorkflow`](https://github.com/jay77721/CXWorkflow) multi-session Codex team, Secretary as source of truth, serial relay, rate-limit safe.
-- ⚙️ **Distributed & Backend**: [`gofile`](https://github.com/jay77721/gofile) chunked upload / MinIO, [`SaokaCache`](https://github.com/jay77721/SaokaCache) gRPC + etcd, NATS JetStream, Redis / MySQL.
-- 🎨 **Desktop & Web**: [`Glance-Bar`](https://github.com/Team-Novara/Glance-Bar) Tauri + Fluent Design, React / Vite / Vue 3.
-- 🌱 **Now**: PDF highlight / citation, PaddleOCR layout, chunking for retrieval.
+I build retrieval-augmented generation (RAG) systems and backend services in Go. At [Infiniflow](https://github.com/infiniflow), I work on how RAGFlow parses documents and prepares them for retrieval. I also build distributed storage and caching services.
+
+- 🤖 **Agent workflows** · In [CXWorkflow](https://github.com/jay77721/CXWorkflow), a Secretary session keeps a shared record of decisions so the next Codex session can pick up where the last one stopped.
+- ⚙️ **Distributed systems** · [gofile](https://github.com/jay77721/gofile) uploads large files in chunks and stores them in MinIO. [SaokaCache](https://github.com/jay77721/SaokaCache) uses gRPC and etcd for distributed caching.
+- 🎨 **Desktop interfaces** · With [Glance-Bar](https://github.com/Team-Novara/Glance-Bar), I’m exploring how to show music, downloads, and AI task progress at a glance in a Tauri desktop interface.
+
+🌱 **Currently working on** PDF citation highlights, page layout with PaddleOCR, and chunk boundaries for retrieval.
 
 ---
 
 ## 🛠️ Tech Stack & Capabilities
 
-<div align="center">
+### RAG & retrieval
 
-| Domain | Technologies & Tools |
-| :--- | :--- |
-| **RAG & Ingestion** | `Go Ingestion` · `Structured Parser` · `General / Manual Chunker` · `PaddleOCR` · `PDFium` · `MinerU / VLM` · `Infinity / ES` |
-| **AI & Agent Architecture** | `Multi-Agent Orchestration` · `CXWorkflow` · `Agent Harness & Eval` · `Prompt Engineering` |
-| **Backend & Distributed** | `Go` · `gRPC` · `etcd` · `NATS` · `Redis` · `MySQL` · `Docker` |
-| **Frontend & Desktop** | `TypeScript` · `React` · `Vite` · `Vue 3` · `Tauri` · `TailwindCSS` |
+- **Document parsing** · PDFium for PDF processing, PaddleOCR for text and layout recognition, and MinerU or vision-language models for document extraction.
+- **Indexing & search** · Go pipelines for structured parsing, chunking, and tokenization. Infinity and Elasticsearch for retrieval.
 
-</div>
+### Go backend & distributed systems
 
-<br/>
+- **Services & messaging** · gRPC for service calls, etcd for service discovery, and NATS JetStream for persistent messaging.
+- **Storage & infrastructure** · MinIO for object storage, Redis for caching, and MySQL for relational data. Docker for packaging services.
+
+### Agent workflows & interfaces
+
+- **Agent tooling** · Multi-session orchestration with CXWorkflow, prompt design, and agent evaluation.
+- **Web & desktop** · TypeScript with React or Vue 3, Vite, and Tailwind CSS. Tauri for desktop apps.
 
 <div align="center">
   <a href="https://skillicons.dev">
